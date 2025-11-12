@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart ID Tag - ระบบข้อมูลสัตว์เลี้ยงอัจฉริยะ</title>
+    
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'pastel-purple': '#bfa8e0', 
+                        'pastel-purple-light': '#f0e6ff', 
+                        'pastel-purple-dark': '#a28bc7', 
+                    },
+                    fontFamily: {
+                        'kanit': ['Kanit', 'sans-serif'], 
+                        'charmonman': ['Charmonman', 'cursive'], 
+                    }
+                }
+            }
+        }
+    </script>
+<link rel="stylesheet" href="style.css">
+    
+</head>
+<body class="bg-pastel-purple-light font-kanit text-gray-800 antialiased">
+    
+    <header class="bg-white/70 backdrop-blur-sm shadow-lg py-12 md:py-16 lg:py-20 text-center relative overflow-hidden">
+        <span class="banner-dog-icon dog-left text-5xl md:text-6xl">🐶</span> 
+        
+        <h1 class="text-6xl md:text-7xl lg:text-8xl font-charmonman text-pastel-purple mb-4 leading-tight relative z-10">
+            Smart ID Tag
+        </h1>
+        <p class="text-xl md:text-2xl text-gray-600 max-w-4xl mx-auto px-4 relative z-10">
+            แท็กอัจฉริยะ เพื่อสัตว์เลี้ยงที่คุณรัก ❤️ พร้อมข้อมูลครบครัน ปลอดภัย มั่นใจทุกการเดินทาง
+        </p>
+        
+        <span class="banner-dog-icon dog-right text-5xl md:text-6xl">🐕</span> 
+    </header>
+
+    <nav class="bg-pastel-purple py-4 shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-center space-x-8 md:space-x-12">
+            <a href="#about" class="text-white hover:text-pastel-purple-light text-lg font-semibold transition duration-300">เกี่ยวกับเรา</a>
+            <a href="#media" class="text-white hover:text-pastel-purple-light text-lg font-semibold transition duration-300">แกลเลอรี่</a>
+            <a href="#features" class="text-white hover:text-pastel-purple-light text-lg font-semibold transition duration-300">คุณสมบัติ</a> <a href="#link-qr" class="text-white hover:text-pastel-purple-light text-lg font-semibold transition duration-300">เชื่อมต่อแอป</a>
+            <a href="#contact" class="text-white hover:text-pastel-purple-light text-lg font-semibold transition duration-300">ติดต่อ</a>
+        </div>
+    </nav>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        
+        <section id="about" class="py-12">
+            <h2 class="text-4xl font-bold text-center mb-12 text-pastel-purple">
+                เกี่ยวกับ Smart ID Tag 🐶
+            </h2>
+            <div class="bg-white p-8 rounded-2xl shadow-xl max-w-4xl mx-auto text-lg leading-relaxed">
+                <p class="mb-4">
+                    <span class="font-semibold text-pastel-purple">Smart ID Tag</span> คือนวัตกรรมแท็กประจำตัวสัตว์เลี้ยงอัจฉริยะ ที่ออกแบบมาเพื่อความปลอดภัยและความอุ่นใจของเจ้าของสัตว์เลี้ยงทุกท่าน เราเชื่อว่าสัตว์เลี้ยงเป็นส่วนหนึ่งของครอบครัว และการดูแลพวกเขาอย่างดีที่สุดคือสิ่งที่เรามุ่งมั่น
+                </p>
+                <p class="mb-4">
+                    ระบบของเราไม่ใช่แค่แท็กธรรมดา แต่เป็นแพลตฟอร์มที่ช่วยให้คุณสามารถบันทึกข้อมูลสำคัญของสัตว์เลี้ยงได้อย่างครบวงจร ไม่ว่าจะเป็นรูปภาพ วิดีโอ ประวัติสุขภาพ หรือแม้แต่เสียงเรียกที่คุ้นเคย ทุกข้อมูลจะถูกจัดเก็บอย่างปลอดภัยและสามารถเข้าถึงได้ง่ายเพียงแค่สแกน
+                </p>
+                <p>
+                    เป้าหมายของเราคือการสร้างสังคมที่สัตว์เลี้ยงทุกตัวได้รับการปกป้อง และการตามหาสัตว์เลี้ยงที่พลัดหลงเป็นเรื่องง่ายและรวดเร็วขึ้น ด้วย Smart ID Tag คุณจะหมดกังวลเรื่องการพลัดหลง และมีเวลาแห่งความสุขกับสัตว์เลี้ยงแสนรักได้มากขึ้น
+                </p>
+            </div>
+        </section>
+        
+        <hr class="border-pastel-purple opacity-30 my-10" />
+
+        <section id="media" class="py-12">
+            <h2 class="text-4xl font-bold text-center mb-12 text-pastel-purple">
+                🖼️ แกลเลอรี่ของเรา 🎞️
+            </h2>
+            
+            <div class="mb-16">
+                <h3 class="text-3xl font-bold text-pastel-purple mb-8 text-center">คลังภาพความประทับใจ</h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="relative group rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition duration-300 hover-container">
+                        <img src="https://via.placeholder.com/600x400/bfa8e0/ffffff?text=Pet+Image+1" alt="Pet Image 1" class="w-full h-64 object-cover">
+                        <div class="absolute inset-0 bg-black bg-opacity-70 flex items-center justify-center p-4">
+                            <p class="text-white text-lg font-semibold hover-reveal-content text-center">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Adipisci, rerum.</p>
+                        </div>
+                    </div>
+                    <div class="relative group rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition duration-300 hover-container">
+                        <img src="https://via.placeholder.com/600x400/f0e6ff/bfa8e0?text=Pet+Image+2" alt="Pet Image 2" class="w-full h-64 object-cover">
+                        <div class="absolute inset-0 bg-black bg-opacity-70 flex items-center justify-center p-4">
+                            <p class="text-white text-lg font-semibold hover-reveal-content text-center">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nostrum, sint!</p>
+                        </div>
+                    </div>
+                    <div class="relative group rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition duration-300 hover-container">
+                        <img src="https://via.placeholder.com/600x400/a28bc7/ffffff?text=Pet+Image+3" alt="Pet Image 3" class="w-full h-64 object-cover">
+                        <div class="absolute inset-0 bg-black bg-opacity-70 flex items-center justify-center p-4">
+                            <p class="text-white text-lg font-semibold hover-reveal-content text-center">Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi, vitae.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-16">
+                <h3 class="text-3xl font-bold text-pastel-purple mb-8 text-center">วิดีโอแนะนำ</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="relative group rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition duration-300 hover-container">
+                        <div class="w-full h-64 bg-gray-200 flex items-center justify-center text-gray-500 text-lg">
+                            <span class="absolute z-10 text-4xl text-white opacity-75 group-hover:opacity-100 transition duration-300">▶️</span>
+                            <iframe class="w-full h-full absolute inset-0 object-cover" src="https://www.youtube.com/embed/dQw4w9WgXcQ?controls=0" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        </div>
+                        <div class="absolute inset-0 bg-black bg-opacity-70 flex items-center justify-center p-4">
+                            <p class="text-white text-lg font-semibold hover-reveal-content text-center">Lorem ipsum dolor sit amet consectetur adipisicing elit. Repudiandae, culpa!</p>
+                        </div>
+                    </div>
+                    <div class="relative group rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition duration-300 hover-container">
+                        <div class="w-full h-64 bg-gray-200 flex items-center justify-center text-gray-500 text-lg">
+                            <span class="absolute z-10 text-4xl text-white opacity-75 group-hover:opacity-100 transition duration-300">▶️</span>
+                             <iframe class="w-full h-full absolute inset-0 object-cover" src="https://www.youtube.com/embed/P_P5F-y04K0?controls=0" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        </div>
+                        <div class="absolute inset-0 bg-black bg-opacity-70 flex items-center justify-center p-4">
+                            <p class="text-white text-lg font-semibold hover-reveal-content text-center">Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolores, quo.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div>
+                <h3 class="text-3xl font-bold text-pastel-purple mb-8 text-center">เรื่องราวจากผู้ใช้งาน</h3>
+                <div class="relative bg-white p-8 rounded-2xl shadow-xl">
+                    <div id="carousel" class="overflow-hidden relative w-full h-96">
+                        <div id="carousel-inner" class="flex transition-transform duration-500 ease-in-out h-full">
+                            
+                            <div class="w-full flex-shrink-0 flex flex-col md:flex-row items-center justify-center p-4">
+                                <img src="https://via.placeholder.com/300x300/bfa8e0/ffffff?text=User+Pet+1" alt="Pet from user 1" class="w-48 h-48 md:w-64 md:h-64 object-cover rounded-full shadow-lg mb-6 md:mb-0 md:mr-8">
+                                <div class="text-center md:text-left hover-container">
+                                    <h4 class="text-2xl font-bold text-pastel-purple mb-2">เจ้าบราวนี่กับ Smart ID Tag</h4>
+                                    <p class="text-gray-700 text-lg hover-reveal-content">"Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat minus dolore animi, nemo reiciendis sapiente ab unde. Voluptatum culpa rem."</p>
+                                </div>
+                            </div>
+                            <div class="w-full flex-shrink-0 flex flex-col md:flex-row items-center justify-center p-4">
+                                <img src="https://via.placeholder.com/300x300/f0e6ff/bfa8e0?text=User+Pet+2" alt="Pet from user 2" class="w-48 h-48 md:w-64 md:h-64 object-cover rounded-full shadow-lg mb-6 md:mb-0 md:mr-8">
+                                <div class="text-center md:text-left hover-container">
+                                    <h4 class="text-2xl font-bold text-pastel-purple mb-2">น้องมิ้มปลอดภัยเพราะแท็กนี้!</h4>
+                                    <p class="text-gray-700 text-lg hover-reveal-content">"Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam."</p>
+                                </div>
+                            </div>
+                            <div class="w-full flex-shrink-0 flex flex-col md:flex-row items-center justify-center p-4">
+                                <img src="https://via.placeholder.com/300x300/a28bc7/ffffff?text=User+Pet+3" alt="Pet from user 3" class="w-48 h-48 md:w-64 md:h-64 object-cover rounded-full shadow-lg mb-6 md:mb-0 md:mr-8">
+                                <div class="text-center md:text-left hover-container">
+                                    <h4 class="text-2xl font-bold text-pastel-purple mb-2">เรื่องเล่าจากคุณสมบัติ</h4>
+                                    <p class="text-gray-700 text-lg hover-reveal-content">"Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt."</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <button id="prev-slide" class="absolute left-4 top-1/2 -translate-y-1/2 bg-white/70 hover:bg-white p-3 rounded-full shadow-md text-pastel-purple focus:outline-none">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path></svg>
+                    </button>
+                    <button id="next-slide" class="absolute right-4 top-1/2 -translate-y-1/2 bg-white/70 hover:bg-white p-3 rounded-full shadow-md text-pastel-purple focus:outline-none">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                    </button>
+                </div>
+            </div>
+
+        </section>
+
+        <hr class="border-pastel-purple opacity-30 my-10" />
+        
+        <section id="features" class="py-12">
+            <h2 class="text-4xl font-bold text-center mb-12 text-pastel-purple">
+                ✨ คุณสมบัติเด่นของเรา ✨
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition duration-300 hover-container">
+                    <div class="text-center mb-4">
+                        <span class="text-5xl mb-4 block">📸</span>
+                        <h3 class="text-2xl font-semibold text-pastel-purple">ข้อมูล Multimedia ครบวงจร</h3>
+                    </div>
+                    <div class="hover-reveal-content text-gray-600 text-center">
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition duration-300 hover-container">
+                    <div class="text-center mb-4">
+                        <span class="text-5xl mb-4 block">💖</span>
+                        <h3 class="text-2xl font-semibold text-pastel-purple">สถานะอัจฉริยะพร้อม Animation</h3>
+                    </div>
+                    <div class="hover-reveal-content text-gray-600 text-center">
+                        <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition duration-300 hover-container">
+                    <div class="text-center mb-4">
+                        <span class="text-5xl mb-4 block">📞</span>
+                        <h3 class="text-2xl font-semibold text-pastel-purple">ติดต่อเจ้าของได้ทันที</h3>
+                    </div>
+                    <div class="hover-reveal-content text-gray-600 text-center">
+                        <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="border-pastel-purple opacity-30 my-10" />
+
+        <section id="link-qr" class="text-center mb-20 bg-white p-8 rounded-2xl shadow-xl">
+            <h2 class="text-4xl font-bold text-pastel-purple mb-8">
+                📲 เชื่อมต่อกับ Smart ID Tag App
+            </h2>
+            <p class="text-lg text-gray-700 mb-8 max-w-3xl mx-auto">
+                สแกน QR Code หรือคลิกลิงก์ด้านล่างเพื่อดาวน์โหลดและจัดการข้อมูลสัตว์เลี้ยงของคุณได้ทันที!
+            </p>
+            <div class="qr-link-section">
+                
+                <div class="flex flex-col items-center">
+                    <div class="qr-placeholder flex items-center justify-center bg-gray-100 border border-gray-300 rounded-lg shadow-inner mb-2">
+                        <span class="text-sm text-gray-500">QR Code iOS</span>
+                    </div>
+                    <a href="#" class="text-pastel-purple hover:underline font-medium">ดาวน์โหลด iOS</a>
+                </div>
+                
+                <div class="flex flex-col items-center">
+                    <div class="qr-placeholder flex items-center justify-center bg-gray-100 border border-gray-300 rounded-lg shadow-inner mb-2">
+                        <span class="text-sm text-gray-500">QR Code Android</span>
+                    </div>
+                    <a href="#" class="text-pastel-purple hover:underline font-medium">ดาวน์โหลด Android</a>
+                </div>
+
+                <div class="flex flex-col items-center">
+                    <div class="qr-placeholder flex items-center justify-center bg-gray-100 border border-gray-300 rounded-lg shadow-inner mb-2">
+                        <span class="text-sm text-gray-500">หรือคลิกที่นี่</span>
+                    </div>
+                    <a href="#" class="text-pastel-purple hover:underline font-medium">เข้าสู่ระบบ/จัดการ</a>
+                </div>
+            </div>
+        </section>
+        
+    </main>
+
+    <footer id="contact" class="bg-pastel-purple-dark text-white py-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h3 class="text-3xl font-bold mb-6">ติดต่อเรา / ผู้พัฒนา</h3>
+            <p class="mb-4">
+                Smart ID Tag พัฒนาขึ้นโดยทีมงานผู้รักสัตว์เลี้ยง เพื่อยกระดับความปลอดภัยและความสะดวกสบายให้กับเจ้าของและเพื่อนสี่ขา
+            </p>
+            <div class="flex flex-wrap justify-center gap-6 mb-8">
+                <a href="mailto:dev.smartidtag@example.com" class="flex items-center space-x-2 text-white hover:text-pastel-purple-light transition duration-300">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                    <span>dev.smartidtag@example.com</span>
+                </a>
+                <a href="#" class="flex items-center space-x-2 text-white hover:text-pastel-purple-light transition duration-300">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                    <span>Facebook Page</span>
+                </a>
+                <a href="#" class="flex items-center space-x-2 text-white hover:text-pastel-purple-light transition duration-300">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                    <span>Line Official</span>
+                </a>
+            </div>
+            
+            <p class="text-sm text-pastel-purple-light mb-2">
+                ลิงก์ภายนอกที่เกี่ยวข้อง:
+            </p>
+        
+
+            <p class="text-sm text-pastel-purple-light">© 2025 Smart ID Tag. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
